@@ -6,4 +6,4 @@ meyveler={
 }
 df = pd.DataFrame(meyveler)
 print(df)
-print(f"Fiyatı 40'tan fazla olanlar: /n {df[df["Fiyat"]>40]}")
+print(f"Fiyatı 40'tan fazla olanlar: \n {df[df["Fiyat"]>40]}")
